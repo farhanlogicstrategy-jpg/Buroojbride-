@@ -1,0 +1,357 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BUROOJ BRIDE BY FARHAN — Embroidered Elegance, Timeless Beauty</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Luxury Editorial Fonts: Cinzel, Playfair Display & Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            cinzel: ['"Cinzel"', 'serif'],
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Montserrat"', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#070709',
+            noir: '#121216',
+            charcoal: '#1A191F',
+            gold: {
+              DEFAULT: '#D4AF37',
+              antique: '#C5A059',
+              light: '#F3D27A',
+              dark: '#9C7B2F'
+            },
+            cream: '#F5EFE6'
+          },
+          boxShadow: {
+            'gold-glow': '0 0 32px rgba(212, 175, 55, 0.16)',
+            'gold-btn': '0 8px 25px rgba(212, 175, 55, 0.25)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #070709;
+      color: #F5EFE6;
+      font-family: 'Montserrat', sans-serif;
+    }
+    /* Luxury Gold Gradient Text */
+    .text-gold-gradient {
+      background: linear-gradient(135deg, #F3D27A 0%, #D4AF37 48%, #9C7B2F 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    /* Luxury Gold Button Gradient */
+    .btn-gold-gradient {
+      background: linear-gradient(135deg, #F3D27A 0%, #D4AF37 55%, #9C7B2F 100%);
+      color: #070709;
+    }
+    .btn-gold-gradient:hover {
+      background: linear-gradient(135deg, #FCE49E 0%, #E5C14A 55%, #B08B36 100%);
+    }
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #070709;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C5A059;
+      border-radius: 9999px;
+    }
+    .tiktok-embed-frame {
+      width: 100%;
+      height: 460px;
+      border: none;
+      border-radius: 0.75rem;
+      background: #070709;
+    }
+    /* Subtle ornamental border pattern */
+    .ornate-border {
+      border: 1px solid rgba(212, 175, 55, 0.28);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold selection:text-obsidian">
+
+  <!-- Toast Notification Banner (No alert() used) -->
+  <div id="toast-container" class="fixed bottom-20 right-5 z-[60] flex flex-col gap-2 pointer-events-none max-w-sm"></div>
+
+  <!-- Floating Direct WhatsApp Button (Always Clickable) -->
+  <a id="floating-wa-btn"
+     href="https://wa.link/zk4n1n"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp"
+     class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-xs sm:text-sm shadow-2xl transition transform hover:scale-105">
+    <i class="fa-brands fa-whatsapp text-xl"></i>
+    <span class="hidden sm:inline">WhatsApp Concierge</span>
+  </a>
+
+  <!-- Top Luxury Announcement Strip -->
+  <div class="bg-noir border-b border-gold/25 text-cream/90 text-[11px] sm:text-xs py-2.5 px-4 text-center tracking-[0.16em] uppercase">
+    <span class="text-gold font-semibold">Worldwide Bespoke Couture</span>
+    <span class="mx-2 text-gold/50">•</span>
+    <span>Tailored to Your Exact Measurements</span>
+    <span class="hidden md:inline mx-2 text-gold/50">•</span>
+    <span class="hidden md:inline text-gold-light">50% Advance Confirms Stitching</span>
+  </div>
+
+  <!-- Main Header (Pure Customer View — Zero Admin Buttons Visible) -->
+  <header class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur-md border-b border-gold/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 sm:h-24 flex items-center justify-between gap-3">
+      
+      <!-- Brand Logo & Title (Secret 5-Tap Trigger for Owner Farhan) -->
+      <div id="secret-logo-trigger" onclick="handleSecretTap()" class="flex items-center gap-3.5 cursor-pointer select-none group">
+        <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden border border-gold/50 shadow-gold-glow bg-obsidian shrink-0 flex items-center justify-center">
+          <img id="header-logo-img" src="https://kommodo.ai/i/SPBfF7n8tGehGC4Ip1Jk" alt="Burooj Bride By Farhan Logo"
+               onerror="this.style.display='none'; document.getElementById('logo-fallback-svg').classList.remove('hidden');"
+               class="w-full h-full object-cover scale-110 group-hover:scale-115 transition duration-500" />
+          <!-- Fallback Monogram SVG if external image link fails to load -->
+          <svg id="logo-fallback-svg" class="hidden w-9 h-9 text-gold" viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="29" stroke="#D4AF37" stroke-width="1.5"/>
+            <text x="50%" y="56%" text-anchor="middle" fill="#D4AF37" font-family="Cinzel, serif" font-size="28" font-weight="700">B</text>
+          </svg>
+        </div>
+        <div>
+          <h1 class="font-cinzel text-base sm:text-xl md:text-2xl font-bold tracking-[0.14em] text-gold-gradient leading-tight">
+            BUROOJ BRIDE
+          </h1>
+          <p class="text-[10px] sm:text-[11px] uppercase tracking-[0.28em] text-gold-antique font-medium mt-0.5">
+            BY FARHAN
+          </p>
+        </div>
+      </div>
+
+      <!-- Customer Actions: Currency Switcher + Direct Clickable TikTok & WhatsApp -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Manual Currency Selector (Auto-detected for UK GBP £, US/Intl USD $, PK PKR) -->
+        <div class="flex items-center bg-noir border border-gold/40 rounded-full px-2.5 py-1.5 text-xs font-semibold text-gold-light">
+          <i class="fa-solid fa-globe text-gold mr-1.5 hidden sm:inline"></i>
+          <select id="currency-selector" aria-label="Select Currency" onchange="handleManualCurrencyChange(this.value)"
+                  class="bg-transparent text-cream focus:outline-none cursor-pointer font-semibold text-xs pr-0.5">
+            <option value="USD" class="bg-noir text-cream">USD ($)</option>
+            <option value="GBP" class="bg-noir text-cream">GBP (£)</option>
+            <option value="EUR" class="bg-noir text-cream">EUR (€)</option>
+            <option value="PKR" class="bg-noir text-cream">PKR (₨)</option>
+          </select>
+        </div>
+
+        <a id="header-tiktok-link"
+           href="https://www.tiktok.com/@burooj.byfarhan?_r=1&_t=ZS-9Bm7maUqG6I"
+           target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-full border border-gold/40 bg-noir hover:bg-gold hover:text-obsidian text-cream text-xs sm:text-sm font-medium tracking-wider transition duration-300">
+          <i class="fa-brands fa-tiktok text-gold"></i>
+          <span class="hidden md:inline">@burooj.byfarhan</span>
+          <span class="md:hidden">TikTok</span>
+        </a>
+
+        <a id="header-wa-link"
+           href="https://wa.link/zk4n1n"
+           target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-3.5 sm:px-5 py-2.5 rounded-full btn-gold-gradient font-semibold text-xs sm:text-sm tracking-wide transition shadow-gold-btn">
+          <i class="fa-brands fa-whatsapp text-base"></i>
+          <span class="hidden sm:inline">WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+
+    <!-- ==================== CUSTOMER STOREFRONT VIEW ==================== -->
+    <section id="storefront-view" class="space-y-12">
+      
+      <!-- Luxury Editorial Hero with Brand Crest -->
+      <div class="relative rounded-3xl bg-gradient-to-br from-noir via-[#14120E] to-obsidian ornate-border p-6 sm:p-12 lg:p-14 overflow-hidden shadow-gold-glow">
+        <!-- Decorative Corner Glow -->
+        <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-gold/10 blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-gold/5 blur-3xl pointer-events-none"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
+          <!-- Left: Brand Crest Logo Showcase -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div onclick="handleSecretTap()" class="relative w-56 h-56 sm:w-72 sm:h-72 rounded-2xl overflow-hidden border border-gold/40 shadow-2xl bg-obsidian p-2 cursor-pointer select-none">
+              <img id="hero-logo-img" src="https://kommodo.ai/i/SPBfF7n8tGehGC4Ip1Jk" alt="Burooj Bride By Farhan — Embroidered Elegance, Timeless Beauty"
+                   onerror="this.parentElement.innerHTML='<div class=\'w-full h-full flex flex-col items-center justify-center text-center p-6 border border-gold/25 rounded-xl\'><span class=\'font-cinzel text-5xl font-bold text-gold-gradient\'>B</span><span class=\'font-cinzel text-sm tracking-[0.25em] text-gold mt-3\'>BUROOJ BRIDE</span><span class=\'text-[10px] tracking-[0.3em] text-gold-antique mt-1\'>BY FARHAN</span></div>'"
+                   class="w-full h-full object-contain rounded-xl" />
+            </div>
+          </div>
+
+          <!-- Right: Brand Narrative & Direct Clickable CTAs -->
+          <div class="lg:col-span-7 text-center lg:text-left space-y-5">
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
+              <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/10 border border-gold/30 text-gold-light text-[11px] font-semibold tracking-[0.22em] uppercase">
+                <i class="fa-solid fa-gem text-gold text-[10px]"></i>
+                <span>Embroidered Elegance • Timeless Beauty</span>
+              </div>
+              <span id="region-currency-badge" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-obsidian border border-gold/35 text-xs text-gold font-medium">
+                <i class="fa-solid fa-location-dot text-[11px]"></i>
+                <span id="region-currency-text">Prices in USD ($)</span>
+              </span>
+            </div>
+
+            <h2 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-cream">
+              Bespoke Bridal &amp; Couture <span class="text-gold-gradient block sm:inline">Crafted For You</span>
+            </h2>
+
+            <p class="text-cream/75 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto lg:mx-0 font-light">
+              Every ensemble by <span class="text-gold font-medium">Burooj Bride By Farhan</span> is intricately hand-embellished and custom-tailored strictly to order for clients worldwide. Choose your design, customize fabric, color, and exact measurements, and confirm directly on WhatsApp.
+            </p>
+
+            <!-- Feature Badges -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1 text-left">
+              <div class="p-3 rounded-xl bg-obsidian/80 border border-gold/20 flex items-center gap-3">
+                <i class="fa-solid fa-ruler-combined text-gold text-base"></i>
+                <div>
+                  <span class="block text-xs font-semibold text-cream">Custom Tailoring</span>
+                  <span class="block text-[11px] text-cream/55">Made to your exact fit</span>
+                </div>
+              </div>
+              <div class="p-3 rounded-xl bg-obsidian/80 border border-gold/20 flex items-center gap-3">
+                <i class="fa-solid fa-wand-sparkles text-gold text-base"></i>
+                <div>
+                  <span class="block text-xs font-semibold text-cream">Artisanal Handwork</span>
+                  <span class="block text-[11px] text-cream/55">Zardozi, Kora &amp; Dabka</span>
+                </div>
+              </div>
+              <div class="p-3 rounded-xl bg-obsidian/80 border border-gold/20 flex items-center gap-3">
+                <i class="fa-solid fa-shield-halved text-gold text-base"></i>
+                <div>
+                  <span class="block text-xs font-semibold text-cream">50% Advance</span>
+                  <span class="block text-[11px] text-cream/55">Confirms production</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hero Action Buttons -->
+            <div class="pt-3 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
+              <a id="hero-tiktok-link"
+                 href="https://www.tiktok.com/@burooj.byfarhan?_r=1&_t=ZS-9Bm7maUqG6I"
+                 target="_blank" rel="noopener noreferrer"
+                 class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl btn-gold-gradient font-bold text-xs sm:text-sm uppercase tracking-wider transition shadow-gold-btn">
+                <i class="fa-brands fa-tiktok text-base"></i>
+                <span>Explore Designs on TikTok</span>
+              </a>
+              <a id="hero-wa-link"
+                 href="https://wa.link/zk4n1n"
+                 target="_blank" rel="noopener noreferrer"
+                 class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl border border-gold/40 hover:border-gold bg-obsidian/80 text-cream text-xs sm:text-sm font-semibold uppercase tracking-wider transition">
+                <i class="fa-brands fa-whatsapp text-[#25D366] text-base"></i>
+                <span>Custom Order on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Catalogue Section -->
+      <div id="catalogue-section" class="space-y-8 pt-2">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-gold/20 pb-5">
+          <div>
+            <span class="text-[11px] uppercase tracking-[0.25em] text-gold font-semibold">Signature Collection</span>
+            <h3 class="font-cinzel text-2xl sm:text-3xl font-bold text-cream mt-1">Bespoke Couture Catalogue</h3>
+            <p class="text-xs sm:text-sm text-cream/65 mt-1">Select any design below to customize fabric, color, and personal measurements.</p>
+          </div>
+          <div id="catalogue-count-badge" class="text-xs font-semibold uppercase tracking-widest text-gold border border-gold/30 bg-noir px-4 py-2 rounded-full self-start sm:self-auto">
+            0 Designs Listed
+          </div>
+        </div>
+
+        <!-- Clean Luxury Empty State (Shown when no dresses are listed yet — NO admin buttons exposed) -->
+        <div id="empty-catalogue-state" class="rounded-3xl ornate-border bg-noir/90 p-8 sm:p-16 text-center max-w-2xl mx-auto space-y-6 shadow-gold-glow">
+          <div class="w-16 h-16 rounded-2xl bg-gold/10 border border-gold/30 text-gold flex items-center justify-center mx-auto text-2xl">
+            <i class="fa-solid fa-crown"></i>
+          </div>
+          <div class="space-y-2.5">
+            <span class="text-[11px] uppercase tracking-[0.28em] text-gold-antique font-semibold">Burooj Bride By Farhan</span>
+            <h4 class="font-cinzel text-xl sm:text-2xl font-bold text-cream leading-snug">
+              New Bespoke Couture Collection Arriving Soon
+            </h4>
+            <p class="text-xs sm:text-sm text-cream/70 leading-relaxed max-w-lg mx-auto">
+              Browse our latest bridal and formal creations on our official TikTok channel, or message us directly on WhatsApp to request a custom-made piece.
+            </p>
+          </div>
+          <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
+            <a id="empty-tiktok-link"
+               href="https://www.tiktok.com/@burooj.byfarhan?_r=1&_t=ZS-9Bm7maUqG6I"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl btn-gold-gradient font-bold text-xs sm:text-sm uppercase tracking-wider transition shadow-gold-btn">
+              <i class="fa-brands fa-tiktok text-base"></i>
+              <span>Watch on TikTok</span>
+            </a>
+            <a id="empty-wa-link"
+               href="https://wa.link/zk4n1n"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl border border-gold/40 hover:border-gold bg-obsidian text-cream text-xs sm:text-sm font-semibold uppercase tracking-wider transition">
+              <i class="fa-brands fa-whatsapp text-[#25D366] text-base"></i>
+              <span>Order via WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Product Grid (Populated dynamically from Owner Listings) -->
+        <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 hidden">
+          <!-- Cards injected via JS -->
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== HIDDEN OWNER ADMIN / LISTING PANEL ==================== -->
+    <section id="admin-view" class="hidden space-y-8">
+      <!-- Admin Header Bar -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-noir p-6 rounded-2xl ornate-border shadow-gold-glow">
+        <div>
+          <div class="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.22em] text-gold">
+            <i class="fa-solid fa-lock-open"></i>
+            <span>Owner-Only Private Studio Panel</span>
+          </div>
+          <h2 class="font-cinzel text-2xl sm:text-3xl font-bold text-cream mt-1">Manage Dress Listings &amp; Rates</h2>
+          <p class="text-xs sm:text-sm text-cream/65 mt-1">Private studio workspace protected by PIN. Hidden from regular visitors.</p>
+        </div>
+        <button onclick="exitAdminMode()"
+                class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl btn-gold-gradient font-bold text-xs uppercase tracking-wider transition shadow-gold-btn">
+          <i class="fa-solid fa-eye"></i>
+          <span>Lock &amp; Return to Storefront</span>
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Left Column: Add / Edit Dress Form -->
+        <div class="lg:col-span-7 space-y-8">
+          <form id="dress-form" onsubmit="handleSaveListing(event)" class="bg-noir p-6 sm:p-8 rounded-2xl ornate-border space-y-6">
+            <div class="flex items-center justify-between border-b border-gold/20 pb-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gold/15 border border-gold/30 text-gold flex items-center justify-center">
+                  <i class="fa-solid fa-plus"></i>
+                </div>
+                <div>
+                  <h3 id="form-heading" class="font-cinzel text-lg sm:text-xl font-bold text-cream">Add New Custom Dress</h3>
+                  <p class="text-xs text-cream/60">Enter base price in USD ($) — automatically converted to GBP (£), EUR (€), and PKR.</p>
+                </div>
+              </div>
+              <button type="button" id="cancel-edit-btn" onclick="resetListingForm()" class="hidden text-xs font-semibold text-red-400 hover:underline">
+                Cancel Edit
+              </button>
+            </div>
+
+            <input type="hidden" id="edit-listing-id" value="" />
+
+          
